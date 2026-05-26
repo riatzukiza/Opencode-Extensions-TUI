@@ -1,0 +1,3 @@
+[submodule "opentui"]
+	path = opentui
+	url = git@github.com:riatzukiza/shuv1337-opentui.git
